@@ -17,6 +17,12 @@ const VIDEOS = [
     category: "Motions",
     url: "https://youtu.be/gpIJhh6gUoM",
     description: "Raising motions, disruptiveness ranking, caucuses, and floor controls."
+  },
+  {
+    title: "Draft Resolution & Voting",
+    category: "Draft Resolution",
+    url: "https://youtu.be/Z3vFCYjUjuQ",
+    description: "Submitting draft resolutions, introduction timers, amendments, and voting."
   }
 ];
 
