@@ -23,6 +23,12 @@ const VIDEOS = [
     category: "Draft Resolution",
     url: "https://youtu.be/Z3vFCYjUjuQ",
     description: "Submitting draft resolutions, introduction timers, amendments, and voting."
+  },
+  {
+    title: "Reports, Settings, Chat & Chair Tools",
+    category: "Chair Tools",
+    url: "https://youtu.be/jUGIS872Llo",
+    description: "Committee reports, scoreboard & marksheet, settings, chat, and chairperson tools."
   }
 ];
 
