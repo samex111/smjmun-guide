@@ -29,6 +29,12 @@ const VIDEOS = [
     category: "Chair Tools",
     url: "https://youtu.be/jUGIS872Llo",
     description: "Committee reports, scoreboard & marksheet, settings, chat, and chairperson tools."
+  },
+  {
+    title: "Final Organizer Window",
+    category: "Organizer",
+    url: "https://youtu.be/DB0r2-88edI",
+    description: "End-to-end organizer desk wrap-up, awards approval, reports, and certificates."
   }
 ];
 
